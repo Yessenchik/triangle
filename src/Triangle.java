@@ -9,7 +9,6 @@ public class Triangle {
                 arr[i][j] = ' ';
             }
         }
-
         for (int i = 0; i < height; i++) {
             arr[i][height - 1 - i] = '/';
             arr[i][height - 1 + i] = '\\';
